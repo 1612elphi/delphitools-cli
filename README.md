@@ -7,11 +7,23 @@ Long live the handmade web.
 
 ## install
 
-```
+#### Cargo:
+
+```sh
 cargo install delphitools-cli
 ```
 
-Or grab a prebuilt binary from the [releases page](https://github.com/1612elphi/delphitools-cli/releases).
+#### Fedora and Its Derivatives:
+```sh
+# First, install the Terra Repository (https://terrapkg.com/)
+sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
+
+# Then install delphitools-cli with dnf
+sudo dnf install delphitools-cli --refresh
+```
+
+#### Prebuilt Binaries:
+You can find prebuild binaries on the [releases page](https://github.com/1612elphi/delphitools-cli/releases).
 
 You get three names: `delphi`, `delphitools`, `dt`. Pick whichever.
 Run `dt install-man` once to get `man delphi` working.
